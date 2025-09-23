@@ -10,7 +10,7 @@ type PropBoardProps = {
 
 export function PropBoard({ scored }: PropBoardProps) {
   return (
-    <Card className="lg:col-span-2">
+    <Card className="lg:col-span-2 justify-center">
       <SectionTitle icon={Search} title="Prop Board (scored by no‑vig probability)" />
       <div className="overflow-auto max-h-[420px] border border-gray-700 rounded-lg">
         <table className="w-full text-sm text-left text-gray-400">
